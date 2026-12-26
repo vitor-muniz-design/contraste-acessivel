@@ -1,5 +1,9 @@
 # Contraste Acessível
 
+![Capa do projeto Contraste Acessível](assets/capa.png)
+
+![Testes](https://github.com/vitor-muniz-design/contraste-acessivel/actions/workflows/testes.yml/badge.svg)
+
 Eu fiz este projeto para juntar duas coisas que estou estudando ao mesmo tempo: programação e design de interfaces.
 
 A ideia é simples. Você informa a cor do texto e a cor do fundo, e o programa calcula a razão de contraste entre elas. Depois, ele mostra se essa combinação atende aos critérios AA e AAA das diretrizes WCAG 2.1.
@@ -88,3 +92,8 @@ Quero evoluir este projeto aos poucos. Algumas ideias para as próximas versões
 ---
 
 Projeto de estudo de Vitor Muniz, estudante de Engenharia de Software em transição para o Design, com foco em design gráfico, UI/UX e acessibilidade.
+
+## English summary
+
+A small Python project that checks color contrast against WCAG 2.1 AA and AAA criteria.
+
